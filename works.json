@@ -1,0 +1,17 @@
+{
+  "site": {
+    "name": "你的名字",
+    "intro": "在這裡寫一兩句自我介紹，例如：我畫插畫，喜歡柔和的色彩與日常的小風景。",
+    "contact": [
+      { "label": "Email", "url": "mailto:you@example.com" },
+      { "label": "Twitter", "url": "https://twitter.com/你的帳號" }
+    ],
+    "footer": "© 你的名字"
+  },
+  "works": [
+    { "file": "sample-1.jpg", "title": "範例作品一", "date": "2026-12", "desc": "這是示範用的說明文字，可以寫創作想法、使用的工具、花了多久。", "tags": ["角色"] },
+    { "file": "sample-2.jpg", "title": "範例作品二", "date": "2026-11", "desc": "不想寫說明的話，這一行可以刪掉或留空。", "tags": ["風景"] },
+    { "file": "sample-3.jpg", "title": "範例作品三", "date": "2026-10", "desc": "", "tags": ["角色", "練習"] },
+    { "file": "sample-4.jpg", "title": "範例作品四", "date": "2026-09", "desc": "", "tags": ["練習"] }
+  ]
+}
